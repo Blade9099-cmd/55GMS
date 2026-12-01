@@ -3,6 +3,5 @@ services:
     name: gms
     runtime: node
     plan: free
-    repo: https://github.com
     buildCommand: npm install
     startCommand: node .
